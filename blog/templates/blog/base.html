@@ -1,0 +1,28 @@
+<!-- blog/templates/blog/base.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Mi Blog{% endblock %}</title>
+</head>
+<body>
+    <header>
+        <h1>Mi Blog</h1>
+        <nav>
+            <a href="/">Inicio</a> |
+            <a href="/autor/">Agregar Autor</a> |
+            <a href="/categoria/">Agregar Categoría</a> |
+            <a href="/post/">Agregar Post</a> |
+            <a href="/buscar/">Buscar Post</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <p>© 2026 Priscila</p>
+    </footer>
+</body>
+</html>
